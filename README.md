@@ -2,12 +2,12 @@
 
 **CleanSL** is a program design that lets households in Freetown, Sierra Leone report waste, ranks the reports by urgency, and plans truck routes so that the most urgent waste is collected first.
 
-This repository contains the algorithm, pseudocode and flowcharts for the **PROG101 Principles of Programming Logic and Design** individual assignment, *Designing Logical Solutions for Sierra Leone Community Challenges*, together with a runnable Flowgorithm program.
+This repository contains the algorithm, pseudocode and flowcharts for the PROG101 Principles of Programming Logic and Design individual assignment, *Designing Logical Solutions for Sierra Leone Community Challenges*, together with a runnable Flowgorithm program.
 
-- **Student:** [Your Name]
-- **Student ID:** [Your ID]
-- **Institution:** Limkokwing University, Sierra Leone
-- **Examiner:** Elijah Fullah
+- Student: Bayallah Ibrahim Samura
+- Student ID: 905006337
+- Institution: Limkokwing University, Sierra Leone
+- Examiner: MR. James Kanga
 
 ---
 
